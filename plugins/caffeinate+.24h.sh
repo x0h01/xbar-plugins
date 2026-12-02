@@ -54,9 +54,9 @@ ICON_INACTIVE="PHN2ZyB3aWR0aD0iMTZweCIgaGVpZ2h0PSIxNnB4IiB2aWV3Qm94PSIwIDAgMC40O
 # modes with arguments, specified as "-" will NOT be used as commands but rather as menu/submenu titles
 MODES=( 
 		"-dim:⦿ Keep awake (system, display, disk)"           # keep the whole device awake along with all sub-systems (system, display, disk)
-		"-dsm:⦿ Keep awake only on AC power"                  # the same with previous mode, but applies ONLY when device is running on AC power
+		"-dism:⦿ Keep awake only on AC power"                 # the same with previous mode, but applies ONLY when device is running on AC power
 		"-:---"
-		"-:Prevent specific sub-system from sleeping"        # menu separator
+		"-:Prevent specific sub-system from sleeping"         # menu separator
 		"-i:» Prevent system from idle sleeping"              # prevents only SYSTEM from sleeping (display and/or disk might fall into idle sleeping)
 		"-s:» Prevent system from sleeping on AC power"       # the same with previous mode, but applies ONLY when device is running on AC power
 		"-d:» Prevent display from sleeping"                  # prevents only DISPLAY from sleeping (system and/or disk might fall into idle sleeping)
